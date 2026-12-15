@@ -274,6 +274,17 @@ ul {
   animation: shake 0.42s ease;
 }
 
+.btn-avatar {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: var(--paper);
+  object-fit: cover;
+  pointer-events: none;
+}
+
 /* --------------------------------------------------------------------------
    Header
    -------------------------------------------------------------------------- */
@@ -306,7 +317,10 @@ ul {
 .brand img {
   width: 36px;
   height: 36px;
-  border-radius: 11px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper);
+  object-fit: cover;
 }
 
 .brand-name {
@@ -608,10 +622,6 @@ ul {
   font-size: 19px;
   font-weight: 900;
   letter-spacing: 1.6px;
-}
-
-.duck-art .duck-bob {
-  animation: bob 3.6s ease-in-out infinite;
 }
 
 .sticker {
@@ -1232,15 +1242,15 @@ ul {
 }
 
 .radar-ring.r1 {
-  width: 32%;
+  width: 46%;
 }
 
 .radar-ring.r2 {
-  width: 64%;
+  width: 68%;
 }
 
 .radar-ring.r3 {
-  width: 92%;
+  width: 90%;
 }
 
 .radar-axis {
@@ -1271,6 +1281,40 @@ ul {
   animation: spin 4.5s linear infinite;
 }
 
+.radar-target {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  display: block;
+  width: 32%;
+  aspect-ratio: 1 / 1;
+  padding: 4px;
+  border: 2px solid rgba(126, 231, 135, 0.78);
+  border-radius: 50%;
+  background: #15111f;
+  box-shadow: 0 0 0 7px rgba(126, 231, 135, 0.1), 0 0 30px rgba(126, 231, 135, 0.38);
+  transform: translate(-50%, -50%);
+}
+
+.radar-target img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.radar-target::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border: 1px solid rgba(126, 231, 135, 0.38);
+  border-radius: 50%;
+  animation: targetPing 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
 .blip {
   position: absolute;
   z-index: 2;
@@ -1296,14 +1340,9 @@ ul {
   animation: blipPulse 2.4s ease-in-out infinite;
 }
 
-.b1 {
-  top: 37%;
-  left: 58%;
-}
-
 .b2 {
-  top: 27%;
-  left: 32%;
+  top: 25%;
+  left: 26%;
 }
 
 .b2 i {
@@ -1313,8 +1352,8 @@ ul {
 }
 
 .b3 {
-  top: 66%;
-  left: 37%;
+  top: 73%;
+  left: 27%;
 }
 
 .b3 i {
@@ -1324,8 +1363,8 @@ ul {
 }
 
 .b4 {
-  top: 58%;
-  left: 72%;
+  top: 62%;
+  left: 78%;
 }
 
 .b4 i {
@@ -2007,6 +2046,13 @@ ul {
   overflow: hidden;
 }
 
+.quote-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
 .quote-foot em {
   margin-left: 2px;
   color: #7a6e8c;
@@ -2026,8 +2072,15 @@ ul {
   background: var(--paper);
   box-shadow: 3px 3px 0 var(--ink);
   font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+  overflow: hidden;
   pointer-events: none;
   animation: floaty 4s ease-in-out infinite alternate;
+}
+
+.float-chip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .chip-duck {
@@ -2217,16 +2270,6 @@ ul {
   }
 }
 
-@keyframes bob {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
-}
-
 @keyframes blipPulse {
   0%,
   100% {
@@ -2236,6 +2279,18 @@ ul {
   50% {
     opacity: 1;
     transform: scale(1.25);
+  }
+}
+
+@keyframes targetPing {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.92);
+  }
+  75%,
+  100% {
+    opacity: 0;
+    transform: scale(1.32);
   }
 }
 
@@ -2810,8 +2865,8 @@ ul {
   .blob,
   .sunburst,
   .duck-art .ring,
-  .duck-art .duck-bob,
-  .float-chip {
+  .float-chip,
+  .radar-target::after {
     animation: none !important;
   }
 }

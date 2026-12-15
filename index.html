@@ -7,7 +7,7 @@
   <meta name="description" content="鸭鸭研究所：用一台老掉牙的 Gaydar、三杯奶茶和无数个深夜聊天记录，认真研究一个毫无悬念的问题。">
   <meta name="theme-color" content="#fff6e5">
   <meta name="color-scheme" content="light">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/yaya-a-icon.png" type="image/png">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -25,7 +25,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="鸭鸭研究所，回到顶部">
-        <img src="assets/favicon.svg" width="36" height="36" alt="">
+        <img src="assets/yaya-a-icon.png" width="36" height="36" alt="">
         <span class="brand-name">鸭鸭研究所</span>
         <span class="brand-tag">DUCK LAB</span>
       </a>
@@ -55,7 +55,7 @@
           </svg>
           <p class="hero-lead">不是猜测，是科学。<br>本所动用一台老掉牙的 Gaydar、三杯奶茶和无数个深夜聊天记录，最终得出一个毫无悬念的结论。</p>
           <div class="hero-actions">
-            <a class="btn btn-lg btn-ink" href="#gaydar"><span aria-hidden="true">🦆</span> 开始鉴定</a>
+            <a class="btn btn-lg btn-ink" href="#gaydar"><img class="btn-avatar" src="assets/yaya-a-icon.png" width="22" height="22" alt="" aria-hidden="true"> 开始鉴定</a>
             <a class="btn btn-lg btn-ghost" href="#evidence">先看证据</a>
           </div>
           <ul class="hero-stats" aria-label="研究数据">
@@ -76,11 +76,11 @@
               <div class="sunburst" aria-hidden="true"></div>
               <svg class="duck-art" viewBox="0 0 460 460" role="img" aria-labelledby="duckTitle duckDesc">
                 <title id="duckTitle">被认证为 gay 的鸭鸭</title>
-                <desc id="duckDesc">一只黄色卡通鸭，举着一面小彩虹旗，周围环绕着写有“CERTIFIED GAY · 鸭鸭认证”的旋转文字。</desc>
+                <desc id="duckDesc">鸭鸭的照片（鸭a），周围环绕着写有“CERTIFIED GAY · 鸭鸭认证”的旋转文字。</desc>
                 <defs>
                   <path id="ringPath" d="M 230 230 m -197 0 a 197 197 0 1 1 394 0 a 197 197 0 1 1 -394 0"/>
-                  <clipPath id="flagClip">
-                    <rect x="314" y="158" width="44" height="33" rx="3"/>
+                  <clipPath id="portraitClip">
+                    <circle cx="230" cy="230" r="158"/>
                   </clipPath>
                 </defs>
 
@@ -90,60 +90,15 @@
                   </text>
                 </g>
 
-                <circle cx="230" cy="230" r="158" fill="#fffdf7" stroke="#17131f" stroke-width="5"/>
+                <circle cx="230" cy="230" r="158" fill="#fffdf7"/>
+                <image href="assets/yaya-a.jpg" x="72" y="72" width="316" height="316" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)"/>
+                <circle cx="230" cy="230" r="158" fill="none" stroke="#17131f" stroke-width="5"/>
 
                 <!-- 小装饰 -->
                 <g aria-hidden="true">
                   <path d="M0 8 C -4 -2 -20 -4 -20 10 C -20 20 -8 26 0 34 C 8 26 20 20 20 10 C 20 -4 4 -2 0 8 Z" fill="#ff5fa2" stroke="#17131f" stroke-width="4" stroke-linejoin="round" transform="translate(125 134) rotate(-12) scale(.85)"/>
                   <path d="M0 -14 L3.5 -3.5 L14 0 L3.5 3.5 L0 14 L-3.5 3.5 L-14 0 L-3.5 -3.5 Z" fill="#5ee7ff" stroke="#17131f" stroke-width="3" stroke-linejoin="round" transform="translate(340 250)"/>
                   <path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3 Z" fill="#ffd23f" stroke="#17131f" stroke-width="2.6" stroke-linejoin="round" transform="translate(112 242)"/>
-                </g>
-
-                <g class="duck-bob">
-                  <!-- 旗杆与彩虹旗 -->
-                  <line x1="310" y1="150" x2="310" y2="298" stroke="#17131f" stroke-width="6" stroke-linecap="round"/>
-                  <g clip-path="url(#flagClip)">
-                    <rect x="314" y="158" width="44" height="5.5" fill="#ff4f8b"/>
-                    <rect x="314" y="163.5" width="44" height="5.5" fill="#ff8a3d"/>
-                    <rect x="314" y="169" width="44" height="5.5" fill="#ffd23f"/>
-                    <rect x="314" y="174.5" width="44" height="5.5" fill="#49d17d"/>
-                    <rect x="314" y="180" width="44" height="5.5" fill="#4aa8ff"/>
-                    <rect x="314" y="185.5" width="44" height="5.5" fill="#9b6bff"/>
-                  </g>
-                  <rect x="314" y="158" width="44" height="33" rx="3" fill="none" stroke="#17131f" stroke-width="4"/>
-
-                  <!-- 脚 -->
-                  <ellipse cx="160" cy="373" rx="27" ry="12" fill="#ff8a3d" stroke="#17131f" stroke-width="6"/>
-                  <ellipse cx="238" cy="373" rx="27" ry="12" fill="#ff8a3d" stroke="#17131f" stroke-width="6"/>
-                  <path d="M146 374 v 7 M158 374 v 7 M170 374 v 7 M224 374 v 7 M236 374 v 7 M248 374 v 7" stroke="#17131f" stroke-width="3" stroke-linecap="round"/>
-
-                  <!-- 身体 -->
-                  <ellipse cx="200" cy="288" rx="98" ry="76" fill="#ffd23f" stroke="#17131f" stroke-width="7"/>
-                  <ellipse cx="200" cy="304" rx="55" ry="44" fill="#ffe589"/>
-
-                  <!-- 翅膀 -->
-                  <ellipse cx="126" cy="292" rx="30" ry="20" fill="#ffc61a" stroke="#17131f" stroke-width="6" transform="rotate(-25 126 292)"/>
-                  <path d="M111 296 Q 120 305 134 300" fill="none" stroke="#17131f" stroke-width="4" stroke-linecap="round"/>
-                  <ellipse cx="278" cy="288" rx="30" ry="20" fill="#ffc61a" stroke="#17131f" stroke-width="6" transform="rotate(25 278 288)"/>
-                  <path d="M268 294 Q 282 298 292 288" fill="none" stroke="#17131f" stroke-width="4" stroke-linecap="round"/>
-
-                  <!-- 头 -->
-                  <path d="M181 104 Q 182 78 204 83 Q 196 91 200 104" fill="#ffd23f" stroke="#17131f" stroke-width="6" stroke-linejoin="round"/>
-                  <circle cx="200" cy="172" r="72" fill="#ffd23f" stroke="#17131f" stroke-width="7"/>
-
-                  <!-- 腮红 -->
-                  <ellipse cx="153" cy="185" rx="13" ry="7.5" fill="#ff9fbe" opacity=".9"/>
-                  <ellipse cx="247" cy="185" rx="13" ry="7.5" fill="#ff9fbe" opacity=".9"/>
-
-                  <!-- 眼睛 -->
-                  <circle cx="174" cy="164" r="7" fill="#17131f"/>
-                  <circle cx="226" cy="164" r="7" fill="#17131f"/>
-                  <circle cx="176.5" cy="161.5" r="2.4" fill="#fffdf7"/>
-                  <circle cx="228.5" cy="161.5" r="2.4" fill="#fffdf7"/>
-
-                  <!-- 嘴 -->
-                  <path d="M172 180 Q 200 168 228 180 Q 226 202 200 205 Q 174 202 172 180 Z" fill="#ff8a3d" stroke="#17131f" stroke-width="6" stroke-linejoin="round"/>
-                  <path d="M185 191 Q 200 200 215 191" fill="none" stroke="#17131f" stroke-width="4" stroke-linecap="round"/>
                 </g>
               </svg>
               <div class="sticker sticker-gay" aria-hidden="true"><span>100%<br>GAY</span></div>
@@ -276,12 +231,12 @@
               <span class="radar-axis radar-axis-h"></span>
               <span class="radar-axis radar-axis-v"></span>
               <span class="radar-sweep"></span>
-              <span class="blip b1"><i></i>鸭鸭</span>
+              <span class="radar-target"><img src="assets/yaya-b.jpg" width="320" height="320" alt=""></span>
               <span class="blip b2"><i></i>奶茶</span>
               <span class="blip b3"><i></i>帅哥</span>
               <span class="blip b4"><i></i>彩虹</span>
             </div>
-            <p class="radar-caption">GAYDAR-9000 · 老年机改 · 从未失手</p>
+            <p class="radar-caption">GAYDAR-9000 · 扫描目标：鸭鸭 · 从未失手</p>
           </div>
 
           <div class="console">
@@ -301,7 +256,7 @@
               </div>
             </div>
             <div class="console-actions">
-              <button class="btn btn-lg btn-yellow" id="scanBtn" type="button"><span aria-hidden="true">🦆</span> <span id="scanBtnText">再测一次</span></button>
+              <button class="btn btn-lg btn-yellow" id="scanBtn" type="button"><img class="btn-avatar" src="assets/yaya-a-icon.png" width="22" height="22" alt="" aria-hidden="true"> <span id="scanBtnText">再测一次</span></button>
               <button class="btn btn-lg btn-outline-light" id="objectBtn" type="button">我反对</button>
             </div>
             <p class="objection-note" id="objectionNote">已收到 0 条反对 · 已驳回 0 条（驳回率 100%）</p>
@@ -488,7 +443,7 @@
         </div>
 
         <div class="quote-stage reveal">
-          <span class="float-chip chip-duck" aria-hidden="true">🦆</span>
+          <span class="float-chip chip-duck" aria-hidden="true"><img src="assets/yaya-a-icon.png" width="48" height="48" alt=""></span>
           <span class="float-chip chip-rainbow" aria-hidden="true">🌈</span>
           <span class="float-chip chip-tea" aria-hidden="true">🧋</span>
           <div class="quote-card" id="quoteCard">
@@ -496,7 +451,7 @@
             <div class="quote-mark" aria-hidden="true">“</div>
             <p class="quote-text" id="quoteText">我不是 gay，我只是比较有彩虹缘。</p>
             <div class="quote-foot">
-              <span class="quote-avatar" aria-hidden="true"><img src="assets/favicon.svg" width="26" height="26" alt=""></span>
+              <span class="quote-avatar" aria-hidden="true"><img src="assets/yaya-b.jpg" width="42" height="42" alt=""></span>
               <span>—— 鸭鸭 <em id="quoteTag">（嘴硬版）</em></span>
             </div>
           </div>
@@ -509,7 +464,7 @@
     <div class="container footer-main">
       <div class="footer-brand">
         <a class="brand brand-light" href="#top" aria-label="鸭鸭研究所，回到顶部">
-          <img src="assets/favicon.svg" width="40" height="40" alt="">
+          <img src="assets/yaya-a-icon.png" width="40" height="40" alt="">
           <span class="brand-name">鸭鸭研究所</span>
         </a>
         <p>结论只有一个，快乐不止一种。</p>
